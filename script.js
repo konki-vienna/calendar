@@ -1,6 +1,6 @@
 let debug = false;
 let showAllDoors = false;
-const novemberTestEndDate = 27; // Letzter Tag im November für Tests
+const novemberTestEndDate = 29; // Letzter Tag im November für Tests
 
 // Beispielbilder und Texte für jeden Tag
 const doorContent = [
@@ -268,7 +268,7 @@ function openDoor(day) {
 
   if (day > currentDay) {
     alert(
-      `Noch etwas Geduld! Dieses Türchen kann erst am ${day}. Dezember geöffnet werden.`
+      `Noch etwas Geduld! Dieses Türchen kann erst am ${day}. Dezember geöffnet werden.`,
     );
     return;
   }
